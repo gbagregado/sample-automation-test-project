@@ -1,0 +1,17 @@
+{
+  "name": "spa-manager-tests",
+  "version": "1.0.0",
+  "description": "Playwright E2E test automation for Spa Manager",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:ui": "npx playwright test --ui",
+    "test:login": "npx playwright test tests/login.spec.ts",
+    "test:booking": "npx playwright test tests/booking.spec.ts",
+    "report": "npx playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.52.0",
+    "dotenv": "^16.4.7"
+  }
+}
